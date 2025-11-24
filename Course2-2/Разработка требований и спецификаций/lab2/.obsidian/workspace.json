@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "9db3d72645991bf9",
+    "type": "split",
+    "children": [
+      {
+        "id": "71db9dc5821079d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b0f09d24c5c2fa0",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ae3f78499d616171",
+    "type": "split",
+    "children": [
+      {
+        "id": "660dd62911d467c7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e090100ec8ea77c6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "54b7217db4523e51",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f52577a6bfb45c13",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "57b893b0c6c55398",
+    "type": "split",
+    "children": [
+      {
+        "id": "b34861621244c5c7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02c9457e0c7ead8d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b5957d96efd6648b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d87485b6b73a654a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1fa882f52fe432ac",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "0b0f09d24c5c2fa0",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "Действия/Вернуть книгу.md",
+    "Действия/Сделать запрос книги.md",
+    "User Story/Story/Автор, 1.md",
+    "Расширения/Просмотреть автора.md",
+    "Действия/Прочесть описания.md",
+    "Расширения/Поменять место проживания.md",
+    "Действия/Указать свои реквизиты.md",
+    "Расширения/Добавить второй номер телефона.md",
+    "User Story/User Story.md",
+    "User Story/Story/Админ, 2.md",
+    "User Story/Story/Менеджер, 2.md",
+    "User Story/Story/Менеджер, 1.md",
+    "User Story/Story/Админ, 1.md",
+    "User Story/Story/Библиотекарь, 2.md",
+    "User Story/Story/Библиотекарь, 1.md",
+    "User Story/Story/Автор, 2.md",
+    "User Story/Story/Пользователь, 4.md",
+    "User Story/Story/Пользователь, 3.md",
+    "User Story/Story/Пользователь, 2.md",
+    "User Story/Story/Пользователь, 1.md",
+    "User Story/Story",
+    "User Story",
+    "Расширения/Рецензии.md",
+    "Действия/Посмотреть отзывы.md",
+    "Расширения/Пользовательские отзывы.md",
+    "Расширения/Уведомить при поступлении.md",
+    "Действия/Найти книгу.md",
+    "Расширения",
+    "Этапы",
+    "Действия"
+  ]
+}

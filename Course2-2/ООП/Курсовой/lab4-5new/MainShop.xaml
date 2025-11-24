@@ -1,0 +1,277 @@
+﻿<Page x:Class="lab4_5.MainShop"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:vm="clr-namespace:lab4_5.ViewModels"
+      xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+      xmlns:localControls="clr-namespace:lab4_5.Controls"
+      Height="450"
+      Title="MainShop">
+    <Page.Resources>
+
+        <vm:VisibilityChangerReversed x:Key="NotVisibilityChanger"/>
+        <vm:ItemsViewModel x:Key="ItemsViewModel"/>
+        <vm:FilterConverter x:Key="FilterConverter"/>
+        <vm:HasNotifications x:Key="HasNotifications"/>
+
+        <Style TargetType="Button">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="border"
+Background="{TemplateBinding Background}"
+   BorderBrush="{TemplateBinding BorderBrush}"
+   BorderThickness="{TemplateBinding BorderThickness}"
+   CornerRadius="4">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="Transparent"/>
+                                <Setter TargetName="border" Property="BorderBrush" Value="Transparent"/>
+                                <Setter TargetName="border" Property="Cursor" Value="Hand"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Page.Resources>
+    <Grid Background="RosyBrown">
+        <ScrollViewer Width="670" Height="400" VerticalAlignment="Bottom" HorizontalAlignment="Left" VerticalScrollBarVisibility="Hidden">
+            <ItemsControl ItemsSource="{Binding Items, Source={StaticResource ItemsViewModel}}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Width="150" Height="250" Margin="5" BorderThickness="2" BorderBrush="Black" Background="WhiteSmoke" CornerRadius="10">
+                            <Button Background="Transparent" BorderThickness="0" Command="{Binding OpenItemCommand, Source={StaticResource ItemManagment}}" CommandParameter="{Binding}">
+                                <Button.ContextMenu>
+                                    <ContextMenu>
+                                        <MenuItem Header="{DynamicResource Open}" Command="{Binding OpenItemCommand, Source={StaticResource ItemManagment}}" 
+                                                  CommandParameter="{Binding}" />
+
+                                        <MenuItem Header="{DynamicResource Copy}" Command="{Binding CopyItemCommand, Source={StaticResource ItemManagment}}" 
+                                                  CommandParameter="{Binding}"
+                                                  Visibility="{Binding User, Source={StaticResource User}, Converter={StaticResource VisibilityChanger}}" />
+
+                                        <MenuItem Header="{DynamicResource Paste}" Command="{Binding PasteItemCommand, Source={StaticResource ItemManagment}}" 
+                                                  CommandParameter="{Binding}"
+                                                  Visibility="{Binding User, Source={StaticResource User}, Converter={StaticResource VisibilityChanger}}"/>
+
+                                        <MenuItem Header="{DynamicResource Delete}" Command="{Binding DeleteItemCommand, Source={StaticResource ItemManagment}}" 
+                                                  CommandParameter="{Binding}"
+                                                  Visibility="{Binding User, Source={StaticResource User}, Converter={StaticResource VisibilityChanger}}" />
+                                        <MenuItem Header="{DynamicResource AddToCart}" Command="{Binding AddToCartCommand, Source={StaticResource ItemManagment}}"
+                                                  CommandParameter="{Binding}"
+                                                  Visibility="{Binding User, Source={StaticResource User}, Converter={StaticResource NotVisibilityChanger}}"/>
+
+                                    </ContextMenu>
+                                </Button.ContextMenu>
+                                <Button.RenderTransform>
+                                    <TranslateTransform x:Name="transform" Y="0"/>
+                                </Button.RenderTransform>
+                                <Button.Style>
+                                    <Style TargetType="Button">
+                                        <Setter Property="Template">
+                                            <Setter.Value>
+                                                <ControlTemplate TargetType="Button">
+                                                    <Border x:Name="border"
+Background="{TemplateBinding Background}"
+   BorderBrush="{TemplateBinding BorderBrush}"
+   BorderThickness="{TemplateBinding BorderThickness}"
+   CornerRadius="4">
+                                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                                    </Border>
+                                                    <ControlTemplate.Triggers>
+                                                        <Trigger Property="IsMouseOver" Value="True">
+                                                            <Setter TargetName="border" Property="Background" Value="Transparent"/>
+                                                            <Setter TargetName="border" Property="BorderBrush" Value="Transparent"/>
+                                                            <Setter TargetName="border" Property="Cursor" Value="Hand"/>
+                                                        </Trigger>
+                                                    </ControlTemplate.Triggers>
+                                                </ControlTemplate>
+                                            </Setter.Value>
+                                        </Setter>
+                                        <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
+                                        <Style.Triggers>
+                                            <EventTrigger RoutedEvent="MouseEnter">
+                                                <BeginStoryboard>
+                                                    <Storyboard>
+                                                        <DoubleAnimation Storyboard.TargetProperty="RenderTransform.(TranslateTransform.Y)"
+                                             To="-5" Duration="0:0:0.2" />
+                                                    </Storyboard>
+                                                </BeginStoryboard>
+                                            </EventTrigger>
+                                            <EventTrigger RoutedEvent="MouseLeave">
+                                                <BeginStoryboard>
+                                                    <Storyboard>
+                                                        <DoubleAnimation Storyboard.TargetProperty="RenderTransform.(TranslateTransform.Y)"
+                                             To="0" Duration="0:0:0.2" />
+                                                    </Storyboard>
+                                                </BeginStoryboard>
+                                            </EventTrigger>
+                                        </Style.Triggers>
+                                        
+                                    </Style>
+                                </Button.Style>
+                                <Button.Content>
+                                    <StackPanel>
+                                        <Image Source="{Binding PhotoName, Converter={StaticResource PhotoPathConverter}, ConverterParameter=1}" Width="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType=Button}}" Stretch="Uniform" Margin="5"/>
+                                        <Separator Margin="3, 0, 3, 0"/>
+                                        <TextBlock Text="{Binding Name}" FontWeight="Bold" MinHeight="30" TextWrapping="Wrap" Margin="5,5,5,0"/>
+                                        <TextBlock Text="{Binding SDescription}" FontStyle="Italic" MinHeight="30" TextWrapping="Wrap" Margin="5,0,5,0"/>
+                                        <TextBlock Text="{Binding Price, StringFormat='{}{0} BYN'}" FontSize="10" Margin="5,5,5,0"/>
+                                    </StackPanel>
+                                </Button.Content>
+                            </Button>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+        <Button Width="25" ToolTip="Добавить товар" Height="25" Background="Transparent" BorderBrush="Transparent" Visibility="{Binding User, Source={StaticResource User}, Converter={StaticResource VisibilityChanger}}" 
+            Command="{Binding CreateItemCommand, Source={StaticResource ItemManagment}}" HorizontalAlignment="Left" Margin="680,100,0,0" VerticalAlignment="Top">
+            <Image Source="pack://siteoforigin:,,,/Icons/Plus.png"/>
+        </Button>
+        <Border Background="WhiteSmoke" CornerRadius="5" Margin="0, 10, 10,0" VerticalAlignment="Top" HorizontalAlignment="Right">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Label Grid.Column="2" Content="{Binding User.Name, Source={StaticResource User}}" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                <Button ToolTip="Выход" Grid.Column="3" Height="{Binding ActualHeight, ElementName=SearchLabel}" Background="Transparent" BorderBrush="Transparent" Click="LogOut" HorizontalAlignment="Left" VerticalAlignment="Top">
+                    <Image Source="pack://siteoforigin:,,,/Icons/Exit.png"/>
+                    <Button.Style>
+                        <Style TargetType="Button">
+                            <Setter Property="Background" Value="Transparent"/>
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="Button">
+                                        <Border x:Name="border"
+Background="{TemplateBinding Background}"
+   BorderBrush="{TemplateBinding BorderBrush}"
+   BorderThickness="{TemplateBinding BorderThickness}"
+   CornerRadius="4">
+                                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter TargetName="border" Property="BorderBrush" Value="Transparent"/>
+                                                <Setter TargetName="border" Property="Cursor" Value="Hand"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)" To="RosyBrown" Duration="0:0:0:0.3"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <ColorAnimation Storyboard.TargetProperty="(Button.Background).(SolidColorBrush.Color)" To="Transparent" Duration="0:0:0:0.3"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Button.Style>
+                </Button>
+                <Button ToolTip="Корзина" Grid.Column="1" Height="{Binding ActualHeight, ElementName=SearchLabel}" Background="Transparent" BorderBrush="Transparent" Visibility="{Binding User, Source={StaticResource User}, Converter={StaticResource NotVisibilityChanger}}" Click="GoToCart">
+                    <Image Source="pack://siteoforigin:,,,/Icons/Cart.png"/>
+                </Button>
+                <Button Grid.Column="0" Height="{Binding ActualHeight, ElementName=SearchLabel}" Background="Transparent" BorderBrush="Transparent" Click="SwapLangs">
+                    <Image Source="pack://siteoforigin:,,,/Icons/SwapLangs.png"/>
+                </Button>
+            </Grid>
+        </Border>
+        <Grid Margin="10, 10, 0, 0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Column="0" Height="{Binding ActualHeight, ElementName=SearchLabel}" VerticalAlignment="Top"  CornerRadius="10" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="1" ClipToBounds="True">
+                <TextBox VerticalAlignment="Center" DataContext="{Binding Filtering.Search, Source={StaticResource ItemsViewModel}}" BorderThickness="0" Background="Transparent" Text="{Binding Value, Mode=TwoWay, Converter={StaticResource FilterConverter}, UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap" Width="200"/>
+            </Border>
+            <Label Content="{DynamicResource Search}" x:Name="SearchLabel" VerticalAlignment="Top" Grid.Column="1"/>
+        </Grid>
+        <Expander Padding="2" MinHeight="{Binding ActualHeight, ElementName=SearchLabel}" Background="WhiteSmoke" BorderBrush="Black" BorderThickness="1" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="400, 10, 0, 0" Header="Фильтры">
+            <StackPanel DataContext="{Binding Filtering, Source={StaticResource ItemsViewModel}}">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <!-- MaxPrice -->
+                    <Label Grid.Column="0" Grid.Row="0" Content="{Binding MaxPrice.Name}"/>
+                    <localControls:NumericTextBox Grid.ColumnSpan="2" Grid.Column="1" Grid.Row="0" Text="{Binding MaxPrice.Value, Mode=TwoWay, Converter={StaticResource FilterConverter}, UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap"/>
+                    <CheckBox Grid.Column="3" Grid.Row="0" IsChecked="{Binding MaxPrice.IsChecked, Mode=TwoWay}"/>
+                    <!-- MinPrice -->
+                    <Label Grid.Column="0" Grid.Row="1" Content="{Binding MinPrice.Name}"/>
+                    <localControls:NumericTextBox Grid.ColumnSpan="2" Grid.Column="1" Grid.Row="1" Text="{Binding MinPrice.Value, Mode=TwoWay, Converter={StaticResource FilterConverter}, UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap"/>
+                    <CheckBox Grid.Column="3" Grid.Row="1" IsChecked="{Binding MinPrice.IsChecked, Mode=TwoWay}"/>
+                    <!-- Ascend or Descend -->
+                    <Label Grid.Column="0" Grid.Row="2" Content="{Binding AscendDescend.Name}"/>
+                    <ComboBox Width="Auto" Grid.Column="1" Grid.Row="2" ItemsSource="{Binding Properties}" Text="{Binding AscendDescend.Value.PropertyName, Converter={StaticResource FilterConverter}, Mode=TwoWay}"/>
+                    <ComboBox Width="Auto" Grid.Column="2" Grid.Row="2" ItemsSource="{Binding AscDescStrings}" SelectedItem="{Binding AscendDescend.Value.Sort, Converter={StaticResource FilterConverter}, Mode=TwoWay}"/>
+                    <CheckBox Grid.Column="3" Grid.Row="2" IsChecked="{Binding AscendDescend.IsChecked, Mode=TwoWay}"/>
+                </Grid>
+            </StackPanel>
+        </Expander>
+        <Expander Padding="2" MinHeight="{Binding ActualHeight, ElementName=SearchLabel}" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="350, 10, 0, 0" BorderBrush="Black" BorderThickness="1" MaxWidth="200" Background="WhiteSmoke" Visibility="{Binding User, Source={StaticResource User}, Converter={StaticResource HasNotifications}}">
+            <Expander.Header>
+                <Image Width="20" Height="20" Source="pack://siteoforigin:,,,/Icons/Notification.png"/>
+            </Expander.Header>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <ItemsControl Grid.Row="0" ItemsSource="{Binding Notifications, Source={StaticResource User}}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel Orientation="Vertical"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0" Margin="5, 0, 5, 0" TextWrapping="Wrap" Text="{Binding Text}"/>
+                                <Separator Margin="5,0,5,0" Grid.Row="1"/>
+                            </Grid>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <Button BorderBrush="Transparent" Background="Transparent" Grid.Row="1" Content="Очистить" Command="{Binding ClearNotificationsCommand, Source={StaticResource User}}" Width="Auto"/>
+            </Grid>
+        </Expander>
+    </Grid>
+
+</Page>

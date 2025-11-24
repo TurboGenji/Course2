@@ -1,0 +1,24 @@
+﻿Сборка начата 26.12.2024 15:28:31.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\SE_ASM4\Result\Result.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\Result.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\Result.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling ..\..\result.asm...
+         cmd.exe /C "C:\Users\comp\AppData\Local\Temp\tmp12802a12c2364ca6b419ea1d0fdcc1a2.cmd"
+         ml.exe /c /nologo /Zi /Fo"Debug\result.obj" /W3 /errorReport:prompt  /Ta..\..\result.asm
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"C:\BELSTU\Course2-1\КПО\SE_ASM4\Debug\Result.exe" /INCREMENTAL /ILK:"Debug\Result.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\BELSTU\Course2-1\КПО\SE_ASM4\Debug\Result.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\BELSTU\Course2-1\КПО\SE_ASM4\Debug\Result.lib" /MACHINE:X86 Debug\result.obj
+         Result.vcxproj -> C:\BELSTU\Course2-1\КПО\SE_ASM4\Debug\Result.exe
+       FinalizeBuildStatus:
+         Файл "Debug\Result.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\Result.tlog\Result.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\SE_ASM4\Result\Result.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.89

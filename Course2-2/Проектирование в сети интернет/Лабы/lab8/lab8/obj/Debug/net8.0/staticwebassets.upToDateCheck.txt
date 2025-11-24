@@ -1,0 +1,11 @@
+wwwroot\Photo\Base.jpg
+wwwroot\Photo\Berners-Lee.jpg
+wwwroot\Photo\Chomsky.jpg
+wwwroot\Photo\Codd.jpg
+wwwroot\Photo\Dijkstra.jpg
+wwwroot\Photo\Knuth.jpg
+wwwroot\Photo\leonardo.jpg
+wwwroot\Photo\Linus.jpg
+wwwroot\Photo\lol.jpg
+wwwroot\Photo\Neumann.jpg
+wwwroot\Photo\NewCelebrity.png

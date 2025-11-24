@@ -1,0 +1,6 @@
+{
+  "Celebrities": {
+    "PhotosFolder": "C\\BELSTU\\Course2-2\\�������������� � ���� ��������\\Photo",
+    "ConnectionString": "Data source=LALL\\SQLEXPRESS;Initial Catalog=LES01;Trusted_Connection=true;TrustServerCertificate=true;"
+  }
+}

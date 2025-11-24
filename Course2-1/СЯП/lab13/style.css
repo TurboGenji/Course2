@@ -1,0 +1,107 @@
+body {
+  background-color: #f4f4f1;
+}
+
+.List {
+  background-color: #f4f4f1;
+  width: clamp(0px, 100%, 1250px);
+  margin: auto;
+  display: flex;
+  align-self: center;
+  flex-direction: column;
+}
+.List h1 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: #0eaf52;
+  text-align: center;
+  font-size: 40px;
+}
+.List .inp {
+  display: flex;
+  width: 70%;
+  align-self: center;
+  justify-content: space-around;
+}
+.List .inp input {
+  align-self: center;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  width: 70%;
+  margin-left: 20px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 10px;
+}
+.List .inp #add {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border: 0;
+  width: 20%;
+  height: 60px;
+  background-color: #0eaf52;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+}
+.List .buttons {
+  width: 80%;
+  margin-top: 30px;
+  display: flex;
+  align-self: center;
+  justify-content: space-around;
+}
+.List .buttons button {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border: 0px;
+  width: 33%;
+  height: 60px;
+  background-color: #0eaf52;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+}
+.List #tasks {
+  width: 90%;
+}
+.List #tasks li {
+  display: flex;
+  justify-content: space-around;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  align-items: center;
+  width: 100%;
+  list-style-type: none;
+  height: 60px;
+  background-color: white;
+  border: 1px solid #505050;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+.List #tasks li input {
+  width: 45%;
+  font-size: 18px;
+  background-color: white;
+  border: 0;
+}
+.List #tasks li input[type=checkbox] {
+  -webkit-clip-path: circle(19px at 50% 50%);
+          clip-path: circle(19px at 50% 50%);
+  width: 10%;
+  height: 50%;
+}
+.List #tasks li button {
+  border: 0;
+  width: 18%;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  cursor: pointer;
+  height: 70%;
+  color: white;
+  border-radius: 10px;
+}
+.List #tasks li button#red {
+  background-color: #007bff;
+}
+.List #tasks li button#rem {
+  background-color: #ff3524;
+}/*# sourceMappingURL=style.css.map */

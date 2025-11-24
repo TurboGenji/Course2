@@ -1,0 +1,47 @@
+Info: VECTOR, lab11, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+Name: VECTOR
+FullName: VECTOR
+Namespace: 
+IsValueType: False
+IsClass: True
+
+Конструкторы: .ctor
+Конструкторы: .ctor
+Конструкторы: .ctor
+
+Методы: get_Vector
+Методы: set_Vector
+
+Параметры: System.Int32[]
+Методы: GetModule
+Методы: GetSkal
+
+Параметры: VECTOR&
+Методы: op_Addition
+
+Параметры: VECTOR
+
+Параметры: VECTOR
+Методы: op_Multiply
+
+Параметры: VECTOR
+
+Параметры: System.Int32
+Методы: op_Subtraction
+
+Параметры: VECTOR
+
+Параметры: VECTOR
+Методы: Equals
+
+Параметры: VECTOR
+Методы: ToString
+Методы: GetHashCode
+Методы: GetType
+Методы: Equals
+
+Параметры: System.Object
+
+Поля: where
+
+

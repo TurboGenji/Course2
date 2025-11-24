@@ -1,0 +1,55 @@
+﻿
+@hp = http://localhost:5172
+@celebrities = /api/Celebrities
+
+GET {{hp}}{{celebrities}}/1
+####
+
+GET {{hp}}{{celebrities}}
+
+####
+
+GET {{hp}}{{celebrities}}/Lifeevents/7
+
+####
+DELETE {{hp}}{{celebrities}}/4
+
+####
+POST {{hp}}{{celebrities}}
+Content-Type: application/json
+{
+  "fullName": "Ершов Андрей",
+  "nationality": "RU",
+  "reqPhotoPath": "Ershow.jpg"
+}
+####
+POST {{hp}}{{celebrities}}
+Content-Type: application/json
+{
+  "id": 13,
+  "fullName": "Ершов Андрей",
+  "nationality": "RU",
+  "reqPhotoPath": "Ershow.jpg"
+}
+####
+@lapi = {{hp}}/api/Lifeevents
+
+####
+GET {{lapi}}
+
+####
+GET {{lapi}}/Celebrities/3
+
+####
+DELETE {{lapi}}/10
+
+####
+POST {{lapi}}
+Content-Type: application/json
+
+{
+  "celebrityId": 13,
+  "date": "1931-04-19T00:00:00",
+  "description": "Дата рождения",
+  "reqPhotoPath": null
+}

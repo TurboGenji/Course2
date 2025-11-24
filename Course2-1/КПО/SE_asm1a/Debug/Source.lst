@@ -1,0 +1,72 @@
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/04/24 18:46:09
+Source.asm						     Page 1 - 1
+
+
+				.586p
+				.model flat, stdcall
+				includelib kernel32.lib
+
+ 00000000			.code
+ 00000000			getmin proc arr: dword, len: dword
+ 00000003  55			push ebp
+ 00000004  BA 00000001		mov edx, 1
+ 00000009  8B 5D 0C		mov ebx, len
+ 0000000C  8B 4D 08		mov ecx, arr
+ 0000000F  8B 01		mov eax, [ecx]
+ 00000011			cycle:
+ 00000011  3B D3		cmp edx, ebx
+ 00000013  74 0C		je endl
+ 00000015  8B 2C 91		mov ebp, [ecx + edx * 4]
+ 00000018  42			inc edx
+ 00000019  3B E8		cmp ebp, eax
+ 0000001B  7F F4		jg cycle
+ 0000001D  8B C5		mov eax, ebp
+ 0000001F  EB F0		jmp cycle
+ 00000021			endl:
+ 00000021  5D			pop ebp
+				ret
+ 00000026			getmin endp
+
+				end
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/04/24 18:46:09
+Source.asm						     Symbols 2 - 1
+
+
+
+
+Segments and Groups:
+
+                N a m e                 Size     Length   Align   Combine Class
+
+FLAT . . . . . . . . . . . . . .	GROUP
+_DATA  . . . . . . . . . . . . .	32 Bit	 00000000 Para	  Public  'DATA'	
+_TEXT  . . . . . . . . . . . . .	32 Bit	 00000026 Para	  Public  'CODE'	
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+getmin . . . . . . . . . . . . .	P Near	 00000000 _TEXT	Length= 00000026 Public STDCALL
+  arr  . . . . . . . . . . . . .	DWord	 bp + 00000008
+  len  . . . . . . . . . . . . .	DWord	 bp + 0000000C
+  cycle  . . . . . . . . . . . .	L Near	 00000011 _TEXT	
+  endl . . . . . . . . . . . . .	L Near	 00000021 _TEXT	
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+@CodeSize  . . . . . . . . . . .	Number	 00000000h   
+@DataSize  . . . . . . . . . . .	Number	 00000000h   
+@Interface . . . . . . . . . . .	Number	 00000003h   
+@Model . . . . . . . . . . . . .	Number	 00000007h   
+@code  . . . . . . . . . . . . .	Text   	 _TEXT
+@data  . . . . . . . . . . . . .	Text   	 FLAT
+@fardata?  . . . . . . . . . . .	Text   	 FLAT
+@fardata . . . . . . . . . . . .	Text   	 FLAT
+@stack . . . . . . . . . . . . .	Text   	 FLAT
+
+	   0 Warnings
+	   0 Errors

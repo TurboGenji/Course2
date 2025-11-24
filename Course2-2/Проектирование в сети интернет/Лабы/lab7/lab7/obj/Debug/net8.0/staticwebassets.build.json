@@ -1,0 +1,1258 @@
+{
+  "Version": 1,
+  "Hash": "bJLbobSZG2ZTcBo1we9vO8gQ59X8ocefhdLidWoKntk=",
+  "Source": "lab7",
+  "BasePath": "_content/lab7",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "lab7\\wwwroot",
+      "Source": "lab7",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\css\\site.css",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8nobo983u2",
+      "Integrity": "fJL39V3feRzjUM6388PgdSqwGxoh7Mv6uqW+h7CeuvM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Base.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Base#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "amseb8mi2v",
+      "Integrity": "now855Kt7LyoZiE+iFdAzMq/p8vPfXnbmgXWi70eVF4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Base.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Berners-Lee.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Berners-Lee#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ghylf66df4",
+      "Integrity": "1Igy/Gla+kRHeVg8yXkuR8b+9gTU/gmyVHgmsuLkkNs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Berners-Lee.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Chomsky.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Chomsky#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cwr7g8yuir",
+      "Integrity": "BKdBuQPv+kan4tu7YJn2YzBecd+QAHuaVcL9VV+w8UA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Chomsky.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Codd.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Codd#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "y3byutqfvn",
+      "Integrity": "vj72eOwHjtcBs8uQitLkr/dKUQdMtTadgPaulOyMlx8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Codd.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Dijkstra.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Dijkstra#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "z99tytpe7c",
+      "Integrity": "N9oXtGDsh5hQr/nta/2lScoreWJtYNCJNyKWsBh9PIM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Dijkstra.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Knuth.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Knuth#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "01sq119lgw",
+      "Integrity": "nNpFdtr+iurtYF8Qs4Qrav+f4EpQHPun96KIw/fbjUg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Knuth.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\leonardo.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/leonardo#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "woqj2atpzt",
+      "Integrity": "4MdrTo0hjjg5f/awW80WkC1ICdIjdVEtQQ3iMBNXps0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\leonardo.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Linus.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Linus#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "256v6bxvfj",
+      "Integrity": "Ki2V0KJZacSYlQQE7sBuJMSI/pbOt0J3tz6Keqp3cmw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Linus.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Lol.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Lol#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "izhearl1wg",
+      "Integrity": "coe7lD5q99ivtNFYZ9WOqisf4Aww85DoTLlppfkf7IE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Lol.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Neumann.jpg",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/Neumann#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7op20yuh95",
+      "Integrity": "d9auynvsm0xY/uBSJUQCJW/CXkw9hg9unbdmvmzGtXc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\Neumann.jpg"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\NewCelebrity.png",
+      "SourceId": "lab7",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\",
+      "BasePath": "_content/lab7",
+      "RelativePath": "Photo/NewCelebrity#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "y52wqdg05u",
+      "Integrity": "9oA5PTQBXdcGMU97v3KvC/l2xBLpwpb2dpS0XWs/2vo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Photo\\NewCelebrity.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.8nobo983u2.css",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fJL39V3feRzjUM6388PgdSqwGxoh7Mv6uqW+h7CeuvM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 30 May 2025 10:18:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8nobo983u2"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fJL39V3feRzjUM6388PgdSqwGxoh7Mv6uqW+h7CeuvM="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fJL39V3feRzjUM6388PgdSqwGxoh7Mv6uqW+h7CeuvM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 30 May 2025 10:18:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fJL39V3feRzjUM6388PgdSqwGxoh7Mv6uqW+h7CeuvM="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Base.amseb8mi2v.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Base.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "933034"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"now855Kt7LyoZiE+iFdAzMq/p8vPfXnbmgXWi70eVF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Mar 2025 15:27:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "amseb8mi2v"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Base.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-now855Kt7LyoZiE+iFdAzMq/p8vPfXnbmgXWi70eVF4="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Base.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Base.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "933034"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"now855Kt7LyoZiE+iFdAzMq/p8vPfXnbmgXWi70eVF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 09 Mar 2025 15:27:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-now855Kt7LyoZiE+iFdAzMq/p8vPfXnbmgXWi70eVF4="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Berners-Lee.ghylf66df4.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Berners-Lee.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "176453"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1Igy/Gla+kRHeVg8yXkuR8b+9gTU/gmyVHgmsuLkkNs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ghylf66df4"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Berners-Lee.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1Igy/Gla+kRHeVg8yXkuR8b+9gTU/gmyVHgmsuLkkNs="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Berners-Lee.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Berners-Lee.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "176453"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1Igy/Gla+kRHeVg8yXkuR8b+9gTU/gmyVHgmsuLkkNs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1Igy/Gla+kRHeVg8yXkuR8b+9gTU/gmyVHgmsuLkkNs="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Chomsky.cwr7g8yuir.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Chomsky.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8756"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BKdBuQPv+kan4tu7YJn2YzBecd+QAHuaVcL9VV+w8UA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cwr7g8yuir"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Chomsky.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-BKdBuQPv+kan4tu7YJn2YzBecd+QAHuaVcL9VV+w8UA="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Chomsky.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Chomsky.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8756"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BKdBuQPv+kan4tu7YJn2YzBecd+QAHuaVcL9VV+w8UA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-BKdBuQPv+kan4tu7YJn2YzBecd+QAHuaVcL9VV+w8UA="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Codd.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Codd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42656"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vj72eOwHjtcBs8uQitLkr/dKUQdMtTadgPaulOyMlx8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vj72eOwHjtcBs8uQitLkr/dKUQdMtTadgPaulOyMlx8="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Codd.y3byutqfvn.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Codd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42656"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vj72eOwHjtcBs8uQitLkr/dKUQdMtTadgPaulOyMlx8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y3byutqfvn"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Codd.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vj72eOwHjtcBs8uQitLkr/dKUQdMtTadgPaulOyMlx8="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Dijkstra.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Dijkstra.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "258281"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N9oXtGDsh5hQr/nta/2lScoreWJtYNCJNyKWsBh9PIM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 16 Feb 2025 22:38:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-N9oXtGDsh5hQr/nta/2lScoreWJtYNCJNyKWsBh9PIM="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Dijkstra.z99tytpe7c.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Dijkstra.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "258281"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N9oXtGDsh5hQr/nta/2lScoreWJtYNCJNyKWsBh9PIM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 16 Feb 2025 22:38:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "z99tytpe7c"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Dijkstra.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-N9oXtGDsh5hQr/nta/2lScoreWJtYNCJNyKWsBh9PIM="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Knuth.01sq119lgw.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Knuth.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "44880"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nNpFdtr+iurtYF8Qs4Qrav+f4EpQHPun96KIw/fbjUg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "01sq119lgw"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Knuth.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nNpFdtr+iurtYF8Qs4Qrav+f4EpQHPun96KIw/fbjUg="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Knuth.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Knuth.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "44880"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nNpFdtr+iurtYF8Qs4Qrav+f4EpQHPun96KIw/fbjUg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nNpFdtr+iurtYF8Qs4Qrav+f4EpQHPun96KIw/fbjUg="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/leonardo.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\leonardo.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "832043"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4MdrTo0hjjg5f/awW80WkC1ICdIjdVEtQQ3iMBNXps0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Feb 2025 21:06:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4MdrTo0hjjg5f/awW80WkC1ICdIjdVEtQQ3iMBNXps0="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/leonardo.woqj2atpzt.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\leonardo.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "832043"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4MdrTo0hjjg5f/awW80WkC1ICdIjdVEtQQ3iMBNXps0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Feb 2025 21:06:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "woqj2atpzt"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/leonardo.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4MdrTo0hjjg5f/awW80WkC1ICdIjdVEtQQ3iMBNXps0="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Linus.256v6bxvfj.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Linus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33545"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ki2V0KJZacSYlQQE7sBuJMSI/pbOt0J3tz6Keqp3cmw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "256v6bxvfj"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Linus.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ki2V0KJZacSYlQQE7sBuJMSI/pbOt0J3tz6Keqp3cmw="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Linus.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Linus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33545"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ki2V0KJZacSYlQQE7sBuJMSI/pbOt0J3tz6Keqp3cmw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:38:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ki2V0KJZacSYlQQE7sBuJMSI/pbOt0J3tz6Keqp3cmw="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Lol.izhearl1wg.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Lol.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "139659"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"coe7lD5q99ivtNFYZ9WOqisf4Aww85DoTLlppfkf7IE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Jun 2025 09:51:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "izhearl1wg"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Lol.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-coe7lD5q99ivtNFYZ9WOqisf4Aww85DoTLlppfkf7IE="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Lol.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Lol.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "139659"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"coe7lD5q99ivtNFYZ9WOqisf4Aww85DoTLlppfkf7IE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Jun 2025 09:51:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-coe7lD5q99ivtNFYZ9WOqisf4Aww85DoTLlppfkf7IE="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Neumann.7op20yuh95.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Neumann.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "321230"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"d9auynvsm0xY/uBSJUQCJW/CXkw9hg9unbdmvmzGtXc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:39:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7op20yuh95"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/Neumann.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-d9auynvsm0xY/uBSJUQCJW/CXkw9hg9unbdmvmzGtXc="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/Neumann.jpg",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\Neumann.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "321230"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"d9auynvsm0xY/uBSJUQCJW/CXkw9hg9unbdmvmzGtXc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Nov 2024 15:39:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-d9auynvsm0xY/uBSJUQCJW/CXkw9hg9unbdmvmzGtXc="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/NewCelebrity.png",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\NewCelebrity.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "57761"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9oA5PTQBXdcGMU97v3KvC/l2xBLpwpb2dpS0XWs/2vo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 30 May 2025 08:48:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9oA5PTQBXdcGMU97v3KvC/l2xBLpwpb2dpS0XWs/2vo="
+        }
+      ]
+    },
+    {
+      "Route": "Photo/NewCelebrity.y52wqdg05u.png",
+      "AssetFile": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab7\\lab7\\wwwroot\\Photo\\NewCelebrity.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "57761"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9oA5PTQBXdcGMU97v3KvC/l2xBLpwpb2dpS0XWs/2vo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 30 May 2025 08:48:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y52wqdg05u"
+        },
+        {
+          "Name": "label",
+          "Value": "Photo/NewCelebrity.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9oA5PTQBXdcGMU97v3KvC/l2xBLpwpb2dpS0XWs/2vo="
+        }
+      ]
+    }
+  ]
+}

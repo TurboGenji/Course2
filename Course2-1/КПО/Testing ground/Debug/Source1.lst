@@ -1,0 +1,55 @@
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/04/24 15:11:36
+Source1.asm						     Page 1 - 1
+
+
+				.586P
+				.model flat, stdcall
+				includelib kernel32.lib
+
+ 00000000			.code
+
+ 00000000			sum proc
+ 00000000  8B 44 24 04			mov eax, [esp + 4]
+ 00000004  03 44 24 08			add eax, [esp + 8]
+ 00000008  C3				ret
+ 00000009			sum endp
+
+				end
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/04/24 15:11:36
+Source1.asm						     Symbols 2 - 1
+
+
+
+
+Segments and Groups:
+
+                N a m e                 Size     Length   Align   Combine Class
+
+FLAT . . . . . . . . . . . . . .	GROUP
+_DATA  . . . . . . . . . . . . .	32 Bit	 00000000 Para	  Public  'DATA'	
+_TEXT  . . . . . . . . . . . . .	32 Bit	 00000009 Para	  Public  'CODE'	
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+sum  . . . . . . . . . . . . . .	P Near	 00000000 _TEXT	Length= 00000009 Public STDCALL
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+@CodeSize  . . . . . . . . . . .	Number	 00000000h   
+@DataSize  . . . . . . . . . . .	Number	 00000000h   
+@Interface . . . . . . . . . . .	Number	 00000003h   
+@Model . . . . . . . . . . . . .	Number	 00000007h   
+@code  . . . . . . . . . . . . .	Text   	 _TEXT
+@data  . . . . . . . . . . . . .	Text   	 FLAT
+@fardata?  . . . . . . . . . . .	Text   	 FLAT
+@fardata . . . . . . . . . . . .	Text   	 FLAT
+@stack . . . . . . . . . . . . .	Text   	 FLAT
+
+	   0 Warnings
+	   0 Errors

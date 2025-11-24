@@ -1,0 +1,20 @@
+﻿@model Celebrity
+@using DAL_Celebrity_MSSQL
+<head>
+	<link href="css/site.css" rel="stylesheet" type="text/css" />
+</head>
+
+<div id="newCeleb">
+	<img src=@("/Photo/"+Model.ReqPhotoPath) id="diamond" />
+	@using (Html.BeginForm("AddCelebrity","Celebrities",FormMethod.Post)){
+		<div>
+			<input value=@(Model.FullName) type="text" name="FullName" id="FullName" placeholder="Celebrities Name">
+			<input value=@(Model.Nationality) type="text" name="Nationality" id="Nationality" placeholder="Nationality">
+		<input type="hidden" value=@(Model.ReqPhotoPath) name="ReqPhotoPath" />
+		</div>
+		<div>
+			<button type="submit">CONFIRMATION</button>
+			<button type="reset">CANCEL </button>
+		</div>
+	}
+</div>

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TestDAL004/1.0.0": {
+        "dependencies": {
+          "DAL004": "1.0.0"
+        },
+        "runtime": {
+          "TestDAL004.dll": {}
+        }
+      },
+      "DAL004/1.0.0": {
+        "runtime": {
+          "DAL004.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TestDAL004/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DAL004/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

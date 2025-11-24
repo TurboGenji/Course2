@@ -1,0 +1,79 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.9 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.9">
+  <diagram name="Страница — 1" id="KywWVP9GRfB-cbU8frmN">
+    <mxGraphModel dx="875" dy="524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6SOd_1k71bvHUxnYth79-1" value="Пользователь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="350" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-2" value="Библиотекарь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="350" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-4" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="6SOd_1k71bvHUxnYth79-1" target="6SOd_1k71bvHUxnYth79-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="310" y="380" as="sourcePoint" />
+            <mxPoint x="273.0941847268939" y="302.67811145482983" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-12" value="Выдать книгу" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="260" width="66.67" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-14" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="6SOd_1k71bvHUxnYth79-2" target="6SOd_1k71bvHUxnYth79-12">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="245" y="360" as="sourcePoint" />
+            <mxPoint x="293" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-20" value="Поиск по жанру или названию" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290.5" y="270" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-24" value="Смотреть статистику" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="345.5" y="180" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-27" value="Админ" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="225.5" y="60" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-28" value="Автор" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="370.5" y="30" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-29" value="Менеджер" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="510.5" y="60" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-30" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6SOd_1k71bvHUxnYth79-28" target="6SOd_1k71bvHUxnYth79-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="315.5" y="290" as="sourcePoint" />
+            <mxPoint x="365.5" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-31" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6SOd_1k71bvHUxnYth79-29" target="6SOd_1k71bvHUxnYth79-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="315.5" y="290" as="sourcePoint" />
+            <mxPoint x="365.5" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-32" value="Добавить книгу или удалить в базу данных" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="175" width="97" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-33" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6SOd_1k71bvHUxnYth79-27" target="6SOd_1k71bvHUxnYth79-32">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="315.5" y="290" as="sourcePoint" />
+            <mxPoint x="365.5" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-43" value="Арендовать/резервировать книгу" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="250" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-44" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=-0.013;exitY=0.419;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="6SOd_1k71bvHUxnYth79-20" target="6SOd_1k71bvHUxnYth79-43">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="240" y="260" as="sourcePoint" />
+            <mxPoint x="400" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6SOd_1k71bvHUxnYth79-45" value="extend" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=5;" vertex="1" parent="1">
+          <mxGeometry x="235" y="270" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

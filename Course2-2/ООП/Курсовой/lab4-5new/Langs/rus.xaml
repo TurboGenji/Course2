@@ -1,0 +1,11 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <system:String x:Key="Search">Поиск</system:String>
+    <system:String x:Key="AddToCart">Добавить в корзину</system:String>
+    <system:String x:Key="Delete">Удалить</system:String>
+    <system:String x:Key="Open">Открыть</system:String>
+    <system:String x:Key="Copy">Копировать</system:String>
+    <system:String x:Key="Paste">Вставить</system:String>
+</ResourceDictionary>

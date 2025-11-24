@@ -1,0 +1,14 @@
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\lab13.GeneratedMSBuildEditorConfig.editorconfig
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\lab13.AssemblyInfoInputs.cache
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\lab13.AssemblyInfo.cs
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\lab13.csproj.CoreCompileInputs.cache
+C:\BELSTU\Course2-1\ООП\lab13\bin\Debug\net8.0\lab13.exe
+C:\BELSTU\Course2-1\ООП\lab13\bin\Debug\net8.0\lab13.deps.json
+C:\BELSTU\Course2-1\ООП\lab13\bin\Debug\net8.0\lab13.runtimeconfig.json
+C:\BELSTU\Course2-1\ООП\lab13\bin\Debug\net8.0\lab13.dll
+C:\BELSTU\Course2-1\ООП\lab13\bin\Debug\net8.0\lab13.pdb
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\lab13.dll
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\refint\lab13.dll
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\lab13.pdb
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\lab13.genruntimeconfig.cache
+C:\BELSTU\Course2-1\ООП\lab13\obj\Debug\net8.0\ref\lab13.dll

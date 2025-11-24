@@ -1,0 +1,24 @@
+﻿Сборка начата 04.12.2024 19:17:19.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\ASM2\ASM2.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\ASM2.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\ASM2.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling Source.asm...
+         cmd.exe /C "C:\Users\comp\AppData\Local\Temp\tmpf1f1ee9ba70c429e99ba36198062ba8b.cmd"
+         ml.exe /c /nologo /Zi /Fo"Debug\Source.obj" /Fl"Debug\\" /W3 /errorReport:prompt  /TaSource.asm
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"C:\BELSTU\Course2-1\КПО\ASM2\Debug\ASM2.exe" /INCREMENTAL /ILK:"Debug\ASM2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\BELSTU\Course2-1\КПО\ASM2\Debug\ASM2.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\BELSTU\Course2-1\КПО\ASM2\Debug\ASM2.lib" /MACHINE:X86 Debug\Source.obj
+         ASM2.vcxproj -> C:\BELSTU\Course2-1\КПО\ASM2\Debug\ASM2.exe
+       FinalizeBuildStatus:
+         Файл "Debug\ASM2.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\ASM2.tlog\ASM2.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\ASM2\ASM2.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:01.58

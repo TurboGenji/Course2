@@ -1,0 +1,87 @@
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/18/24 18:38:26
+Source.asm						     Page 1 - 1
+
+
+				.586p
+				.model flat, stdcall
+				includelib libucrt.lib
+
+				includelib SE_asm1d.lib
+				getmin proto : dword, :dword
+				getmax proto : dword, :dword
+				print proto :dword
+				includelib kernel32.lib
+				ExitProcess PROTO : dword
+
+
+				.stack 4096
+
+ 00000000			.data
+ 00000000 00000001		ok dword 1,2,3,4
+	   00000002
+	   00000003
+	   00000004
+
+ 00000000			.code
+
+
+ 00000000			main proc
+ 00000000  6A 04		push lengthof ok
+ 00000002  68 00000000 R	push offset ok
+ 00000007  E8 00000000 E	call getmin
+ 0000000C  50			push eax
+ 0000000D  6A 04		push lengthof ok
+ 0000000F  68 00000000 R	push offset ok
+ 00000014  E8 00000000 E	call getmax
+ 00000019  5B			pop ebx
+ 0000001A  03 C3		add eax, ebx
+ 0000001C  50			push eax
+ 0000001D  E8 00000000 E	call print
+ 00000022  6A FF		push -1
+ 00000024  E8 00000000 E	call ExitProcess
+ 00000029			main endp
+				end main
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/18/24 18:38:26
+Source.asm						     Symbols 2 - 1
+
+
+
+
+Segments and Groups:
+
+                N a m e                 Size     Length   Align   Combine Class
+
+FLAT . . . . . . . . . . . . . .	GROUP
+STACK  . . . . . . . . . . . . .	32 Bit	 00001000 Para	  Stack	  'STACK'	 
+_DATA  . . . . . . . . . . . . .	32 Bit	 00000010 Para	  Public  'DATA'	
+_TEXT  . . . . . . . . . . . . .	32 Bit	 00000029 Para	  Public  'CODE'	
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+ExitProcess  . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+getmax . . . . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+getmin . . . . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+main . . . . . . . . . . . . . .	P Near	 00000000 _TEXT	Length= 00000029 Public STDCALL
+print  . . . . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+@CodeSize  . . . . . . . . . . .	Number	 00000000h   
+@DataSize  . . . . . . . . . . .	Number	 00000000h   
+@Interface . . . . . . . . . . .	Number	 00000003h   
+@Model . . . . . . . . . . . . .	Number	 00000007h   
+@code  . . . . . . . . . . . . .	Text   	 _TEXT
+@data  . . . . . . . . . . . . .	Text   	 FLAT
+@fardata?  . . . . . . . . . . .	Text   	 FLAT
+@fardata . . . . . . . . . . . .	Text   	 FLAT
+@stack . . . . . . . . . . . . .	Text   	 FLAT
+ok . . . . . . . . . . . . . . .	DWord	 00000000 _DATA	
+
+	   0 Warnings
+	   0 Errors

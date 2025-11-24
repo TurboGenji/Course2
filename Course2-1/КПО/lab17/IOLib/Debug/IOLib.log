@@ -1,0 +1,25 @@
+﻿Сборка начата 18.12.2024 13:14:58.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\lab17\IOLib\IOLib.vcxproj" в узле 3 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\IOLib.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\IOLib.tlog\unsuccessfulbuild".
+       ClCompile:
+         Для всех выходных данных обновления не требуется.
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _LIB /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Yu"pch.h" /Fp"Debug\IOLib.pch" /Fo"Debug\\" /Fd"C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\IOLib.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt IOLib.cpp
+         IOLib.cpp
+       Lib:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\Lib.exe /OUT:"C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\IOLib.lib" /NOLOGO /MACHINE:X86 Debug\IOLib.obj
+         Debug\pch.obj
+         IOLib.vcxproj -> C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\IOLib.lib
+       FinalizeBuildStatus:
+         Файл "Debug\IOLib.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\IOLib.tlog\IOLib.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\lab17\IOLib\IOLib.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.91

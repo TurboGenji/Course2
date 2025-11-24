@@ -1,0 +1,28 @@
+﻿@using lab8.Services
+@inject CountrySelectionService selection
+<head>
+	<link href="css/site.css" rel="stylesheet" type="text/css" />
+</head>
+@{
+	SelectList select = selection.Select;
+	SelectListItem? selected = select.Where(s => s.Value == ViewBag.celebrity.Nationality).FirstOrDefault();
+	if(selected != null)
+		selected.Selected = true;
+}
+<h1>Edit Celebrity</h1>
+<div id="newCeleb">
+	<img src=@("/Photo/"+ViewBag.celebrity.ReqPhotoPath) id="diamond" />
+		@using(Html.BeginForm())
+		{
+		<div>
+			<input type="text" name="FullName" id="FullName" value="@ViewBag.celebrity.FullName" placeholder="Celebrities Name">
+			@Html.DropDownList("Nationality", select as SelectList)
+
+		</div>
+		<input type="text" name="ReqPhotoPath" value="@ViewBag.celebrity.ReqPhotoPath" id="ReqPhotoPath" placeholder="Upload Photo">
+		<div>
+			<button type="submit">OK</button>
+			<button type="reset">CANCEL</button>
+		</div>
+		}
+</div>

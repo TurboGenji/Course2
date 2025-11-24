@@ -1,0 +1,53 @@
+﻿<Window x:Class="lab4_5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab4_5"
+        mc:Ignorable="d"
+        Title="Login" Height="450" Width="800"
+        local:LoginEvents.PreviewLogin="LoginPanel_Tunnel"
+        local:LoginEvents.LoginBubble="LoginPanel_Bubble"
+       >
+    <Grid>
+        <Button x:Name="LoginButton" Width="150" Height="40" Content="Войти" Click="ShowLoginPanel" />
+
+        <Border x:Name="LoginPanel"
+                Width="250"
+                Background="LightGray"
+                BorderBrush="Gray"
+                BorderThickness="1"
+                CornerRadius="10"
+                Visibility="Collapsed"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+            <StackPanel>
+                <TextBlock x:Name="Login" Text="Login" Margin="5,5,5,0"/>
+                <TextBox x:Name="LoginBox" Margin="5,5,5,0"/>
+                <TextBlock x:Name="Password" Text="Password" Margin="5,5,5,0"/>
+                <PasswordBox x:Name="PasswordBox" Margin="5,5,5,0"/>
+                <Button x:Name="SignIn" Content="Sign In" Width="50" Height="30" Command="{x:Static local:LoginCommands.SignIn}"></Button>
+            </StackPanel>
+        </Border>
+        <Button x:Name="RegisterButton" Content="Регистрация" Click="Registrate" Width="150" Height="40" HorizontalAlignment="Center" Margin="0,266,0,0" VerticalAlignment="Top"/>
+        <Border x:Name="RegisterPanel"
+                Width="250"
+                Height="150"
+                Background="LightGray"
+                BorderBrush="Gray"
+                BorderThickness="1"
+                CornerRadius="10"
+                Visibility="Collapsed"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+            <StackPanel>
+                <TextBlock Text="Имя" Margin="5, 5, 5, 0"></TextBlock>
+                <TextBox x:Name="RegisterName" Margin="5, 5, 5, 0"></TextBox>
+                <TextBlock Text="Пароль" Margin="5,5,5,0"></TextBlock>
+                <PasswordBox x:Name="RegisterPassword" Margin="5,5,5,0"></PasswordBox>
+                <Button Margin="5,5,5,0" Content="Зарегистрироваться" Click="Register"></Button>
+            </StackPanel>
+        </Border>
+    </Grid>
+
+</Window>

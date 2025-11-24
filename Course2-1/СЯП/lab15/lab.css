@@ -1,0 +1,17 @@
+.container {
+    width: 30%;
+    display: inline-flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+input {
+    border-radius: 5px;
+}
+select {
+    border-radius: 5px;
+}
+.hidden {
+    position: relative;
+    display: none;
+    color: red;
+}

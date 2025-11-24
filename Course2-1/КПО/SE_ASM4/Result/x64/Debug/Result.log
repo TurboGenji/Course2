@@ -1,0 +1,29 @@
+﻿Сборка начата 26.12.2024 14:47:38.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\SE_ASM4\Result\Result.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+         Создание каталога "x64\Debug\Result.tlog\".
+       InitializeBuildStatus:
+         Создание "x64\Debug\Result.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\Result.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling ..\..\result.asm...
+         cmd.exe /C "C:\Users\comp\AppData\Local\Temp\tmpdff9a071b8e842949e8874105a4499b3.cmd"
+         ml64.exe /c /nologo /Zi /Fo"x64\Debug\result.obj" /W3 /errorReport:prompt  /Ta..\..\result.asm
+     1>..\..\result.asm(1): error A2008: syntax error : .
+     1>..\..\result.asm(2): error A2008: syntax error : .
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\result.obj" /W3 /errorReport:prompt  /Ta..\..\result.asm" с кодом "1".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\SE_ASM4\Result\Result.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "C:\BELSTU\Course2-1\КПО\SE_ASM4\Result\Result.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект _MASM) -> 
+         ..\..\result.asm(1): error A2008: syntax error : .
+         ..\..\result.asm(2): error A2008: syntax error : .
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\result.obj" /W3 /errorReport:prompt  /Ta..\..\result.asm" с кодом "1".
+
+    Предупреждений: 0
+    Ошибок: 3
+
+Прошло времени 00:00:00.40

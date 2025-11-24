@@ -1,0 +1,24 @@
+﻿Сборка начата 18.12.2024 13:14:58.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\lab17\ExtraLib\ExtraLib.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\ExtraLib.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\ExtraLib.tlog\unsuccessfulbuild".
+       ClCompile:
+         Для всех выходных данных обновления не требуется.
+         Для всех выходных данных обновления не требуется.
+       Lib:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\Lib.exe /OUT:"C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\ExtraLib.lib" /NOLOGO /MACHINE:X86 Debug\ExtraLib.obj
+         Debug\pch.obj
+         ExtraLib.vcxproj -> C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\ExtraLib.lib
+       FinalizeBuildStatus:
+         Файл "Debug\ExtraLib.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\ExtraLib.tlog\ExtraLib.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\lab17\ExtraLib\ExtraLib.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.17

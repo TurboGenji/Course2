@@ -1,0 +1,83 @@
+﻿@page
+@model lab7.Pages.NewCelebrityModel
+<h1>Celebrities Dictionary Internet Service</h1>
+<a href="/">Home</a> <a href="/">Lifeevents</a>
+<hr />
+<script>
+    let celebrity = {};
+    let swapped = false;
+    function PhotoValidate(photo) {
+        if (!photo) return;
+        console.log('Тип:', photo.type);
+        if (!photo.type.startsWith('image/')) {
+            alert('Выберите изображение!');
+        return false;
+    }
+    return true;
+    }
+    async function Submit() {
+        celebrity.FullName = document.getElementById("Name").value;
+        celebrity.Nationality = document.getElementById("Country").value;
+       
+        celebrity.ReqPhotoPath = celebrity.ReqPhotoPath.name;
+        
+        const adding = await fetch("/api/Celebrities", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+             },
+             body: JSON.stringify(celebrity)
+        });
+        const addresult = await adding.text();
+        alert("Добавлено");
+    }
+    async function SendImage() {
+        celebrity.ReqPhotoPath = document.getElementById("Photo").files[0];
+        if (!PhotoValidate(celebrity.ReqPhotoPath)) return;
+        const formData = new FormData();
+        formData.append("photo", celebrity.ReqPhotoPath);
+
+        const response = await fetch("/PhotoUpload", {
+        method: "POST",
+        body: formData
+        });
+        const result = await response.text();
+        document.getElementById("ViewPhoto").src="/Photo/" + celebrity.ReqPhotoPath.name;
+        Swap();
+    }
+    function Swap() {
+        if (!swapped) {
+            document.getElementById("firstForm").style.visibility = "collapse";
+            document.getElementById("secondForm").style.visibility = "visible";
+        }
+        else {
+            document.getElementById("firstForm").style.visibility = "visible";
+            document.getElementById("secondForm").style.visibility = "collapse";
+        }
+        swapped = !swapped;
+        return;
+    }
+</script>
+<div style="height: 300px; background: wheat; width: 100%; display: inline-flex;">
+    <div>
+        <img id="ViewPhoto" src="@($"/Photo/{Model.celebrity.ReqPhotoPath}")" onerror="this.onerror=null; this.src = '/Photo/NewCelebrity.png';" style="height:300px; float:left;"/>
+    </div>
+    <form id="firstForm" style="display:inline-block; justify-content: center; align-items:center">
+        <input placeholder="Celebrity Name" id="Name" style="width: 79%"/>
+        <select id="Country" style="width: 20%">
+            <option value="US">USA</option>
+            <option value="RU">Russia</option>
+            <option value="GE">German</option>
+            <option value="CN">China</option>
+            <option value="JP">Japan</option>
+            <option value="UK">United Kingdom</option>
+        </select>
+        <input style="width:100%" type="file" id="Photo"/>
+        <button type="button" onclick="SendImage()" style="width:49%; text-align: center">Ok</button>
+        <a type="button" href="/"><div style="display: inline-block; border: 2px solid gray; background-color: lightgray; width:50%; text-align: center">Cancel</div></a>
+    </form>
+    <form id="secondForm" style="display:inline-block; justify-content: center; align-items:center; visibility:collapse">
+        <button type="button" onclick="Submit()" style="width:100%; text-align: center">Confirm</button>
+        <button type="button" onclick="Swap()" style="width:100%; text-align: center">Cancel</button>
+    </form>
+</div>

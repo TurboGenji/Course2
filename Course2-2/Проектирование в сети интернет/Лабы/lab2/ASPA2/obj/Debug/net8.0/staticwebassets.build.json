@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "1nP/w80hR7VYRDdt2hV60PhNwjRl8mZTNEptoJQ1Tdg=",
+  "Source": "ASPA2",
+  "BasePath": "_content/ASPA2",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ASPA2\\wwwroot",
+      "Source": "ASPA2",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\ASPA2\\wwwroot\\",
+      "BasePath": "_content/ASPA2",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\ASPA2\\wwwroot\\css\\index.css",
+      "SourceId": "ASPA2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\ASPA2\\wwwroot\\",
+      "BasePath": "_content/ASPA2",
+      "RelativePath": "css/index.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\index.css"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\ASPA2\\wwwroot\\js\\Calc.js",
+      "SourceId": "ASPA2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\ASPA2\\wwwroot\\",
+      "BasePath": "_content/ASPA2",
+      "RelativePath": "js/Calc.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\Calc.js"
+    },
+    {
+      "Identity": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\ASPA2\\wwwroot\\Neumann.html",
+      "SourceId": "ASPA2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\ASPA2\\wwwroot\\",
+      "BasePath": "_content/ASPA2",
+      "RelativePath": "Neumann.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Neumann.html"
+    }
+  ]
+}

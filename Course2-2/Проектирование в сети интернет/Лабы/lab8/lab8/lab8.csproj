@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\Photo\Base.jpg" />
+    <None Include="wwwroot\Photo\Berners-Lee.jpg" />
+    <None Include="wwwroot\Photo\Chomsky.jpg" />
+    <None Include="wwwroot\Photo\Codd.jpg" />
+    <None Include="wwwroot\Photo\Dijkstra.jpg" />
+    <None Include="wwwroot\Photo\Knuth.jpg" />
+    <None Include="wwwroot\Photo\leonardo.jpg" />
+    <None Include="wwwroot\Photo\Linus.jpg" />
+    <None Include="wwwroot\Photo\Neumann.jpg" />
+    <None Include="wwwroot\Photo\NewCelebrity.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\lab6\DAL_Celebrity_MSSQL\DAL_Celebrity_MSSQL.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>

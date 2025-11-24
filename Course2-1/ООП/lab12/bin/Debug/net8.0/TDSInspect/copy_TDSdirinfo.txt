@@ -1,0 +1,12 @@
+Файлы:
+lab12.deps.json
+lab12.dll
+lab12.exe
+lab12.pdb
+lab12.runtimeconfig.json
+TDSlogfile.json
+
+
+Папки:
+TDSFiles
+TDSInspect

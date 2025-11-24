@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "1G2fbrDOov0=",
+  "success": true,
+  "projectFilePath": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\DAL003\\DAL003.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alex\\.nuget\\packages\\system.io.pipelines\\9.0.3\\system.io.pipelines.9.0.3.nupkg.sha512",
+    "C:\\Users\\Alex\\.nuget\\packages\\system.text.encodings.web\\9.0.3\\system.text.encodings.web.9.0.3.nupkg.sha512",
+    "C:\\Users\\Alex\\.nuget\\packages\\system.text.json\\9.0.3\\system.text.json.9.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

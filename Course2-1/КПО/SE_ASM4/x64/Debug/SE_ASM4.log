@@ -1,0 +1,31 @@
+﻿Сборка начата 25.12.2024 12:22:51.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\SE_ASM4\SE_ASM4.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+         Создание каталога "x64\Debug\SE_ASM4.tlog\".
+       InitializeBuildStatus:
+         Создание "x64\Debug\SE_ASM4.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\SE_ASM4.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling Source.asm...
+         cmd.exe /C "C:\Users\comp\AppData\Local\Temp\tmp951b3fa33ddf48c5bd8fdcfa845d02d2.cmd"
+         ml64.exe /c /nologo /Zi /Fo"x64\Debug\Source.obj" /W3 /errorReport:prompt  /TaSource.asm
+     1>Source.asm(1): error A2008: syntax error : .
+     1>Source.asm(2): error A2008: syntax error : .
+     1>Source.asm(6): error A2008: syntax error : .
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\Source.obj" /W3 /errorReport:prompt  /TaSource.asm" с кодом "1".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\SE_ASM4\SE_ASM4.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "C:\BELSTU\Course2-1\КПО\SE_ASM4\SE_ASM4.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект _MASM) -> 
+         Source.asm(1): error A2008: syntax error : .
+         Source.asm(2): error A2008: syntax error : .
+         Source.asm(6): error A2008: syntax error : .
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\Source.obj" /W3 /errorReport:prompt  /TaSource.asm" с кодом "1".
+
+    Предупреждений: 0
+    Ошибок: 4
+
+Прошло времени 00:00:00.41

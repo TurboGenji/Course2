@@ -1,0 +1,31 @@
+﻿Сборка начата 18.12.2024 18:43:51.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\SE_asm1d\SE_asm1d.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\SE_asm1d.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\SE_asm1d.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Debug\\" /Fd"C:\BELSTU\Course2-1\КПО\SE_asm1\Debug\SE_asm1d.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt Source.cpp
+         Source.cpp
+     1>C:\BELSTU\Course2-1\КПО\SE_asm1d\Source.cpp(6,9): warning C4018: >: несоответствие типов со знаком и без знака
+     1>C:\BELSTU\Course2-1\КПО\SE_asm1d\Source.cpp(14,9): warning C4018: <: несоответствие типов со знаком и без знака
+       Lib:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\Lib.exe /OUT:"C:\BELSTU\Course2-1\КПО\SE_asm1\Debug\SE_asm1d.lib" /NOLOGO /MACHINE:X86 Debug\Source.obj
+         SE_asm1d.vcxproj -> C:\BELSTU\Course2-1\КПО\SE_asm1\Debug\SE_asm1d.lib
+       FinalizeBuildStatus:
+         Файл "Debug\SE_asm1d.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\SE_asm1d.tlog\SE_asm1d.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\SE_asm1d\SE_asm1d.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "C:\BELSTU\Course2-1\КПО\SE_asm1d\SE_asm1d.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         C:\BELSTU\Course2-1\КПО\SE_asm1d\Source.cpp(6,9): warning C4018: >: несоответствие типов со знаком и без знака
+         C:\BELSTU\Course2-1\КПО\SE_asm1d\Source.cpp(14,9): warning C4018: <: несоответствие типов со знаком и без знака
+
+    Предупреждений: 2
+    Ошибок: 0
+
+Прошло времени 00:00:00.84

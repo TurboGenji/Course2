@@ -1,0 +1,11 @@
+.error {
+  color: red;
+}
+body {
+  text-align: center;
+}
+.hideCheck {
+  width: 0;
+  height: 0;
+  visibility: collapse;
+}

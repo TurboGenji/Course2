@@ -1,0 +1,34 @@
+.Calc {
+  margin-left: 45%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 10%;
+}
+
+.Calculator {
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+}
+
+.Button {
+  color: black;
+  background-color: white;
+  font-size: 14px;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  height: 20px;
+}
+
+#History {
+  color: purple;
+  font-size: 24px;
+}
+
+#Black {
+  color:white;
+  background-color: black;
+}

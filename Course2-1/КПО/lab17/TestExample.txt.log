@@ -1,0 +1,9 @@
+ ----------------протокол----------------- 11.01.2025 13:34:25 ----
+ ----параметры---- 
+-log: C:\BELSTU\Course2-1\КПО\lab17\TestExample.txt.log
+-out: C:\BELSTU\Course2-1\КПО\lab17\TestExample.txt.out
+-in : C:\BELSTU\Course2-1\КПО\lab17\TestExample.txt
+ ----исходные данные---- 
+Количество символов : 391
+Количество строк    : 35
+Проигнорировано     : 0

@@ -1,0 +1,10 @@
+C:\BELSTU\Course2-2\ООП\lab1\bin\Debug\lab1.exe.config
+C:\BELSTU\Course2-2\ООП\lab1\bin\Debug\lab1.exe
+C:\BELSTU\Course2-2\ООП\lab1\bin\Debug\lab1.pdb
+C:\BELSTU\Course2-2\ООП\lab1\obj\Debug\lab1.csproj.AssemblyReference.cache
+C:\BELSTU\Course2-2\ООП\lab1\obj\Debug\lab1.Form1.resources
+C:\BELSTU\Course2-2\ООП\lab1\obj\Debug\lab1.Properties.Resources.resources
+C:\BELSTU\Course2-2\ООП\lab1\obj\Debug\lab1.csproj.GenerateResource.cache
+C:\BELSTU\Course2-2\ООП\lab1\obj\Debug\lab1.csproj.CoreCompileInputs.cache
+C:\BELSTU\Course2-2\ООП\lab1\obj\Debug\lab1.exe
+C:\BELSTU\Course2-2\ООП\lab1\obj\Debug\lab1.pdb

@@ -1,0 +1,20 @@
+﻿@model List<Celebrity>
+@{
+    Layout = null;
+}
+@using DAL_Celebrity_MSSQL
+<head>
+    <link href="css/site.css" rel="stylesheet" type="text/css" />
+</head>
+<h1>Celebrities</h1>
+<div class="celebrities">
+    <a href="/Celebrity/0">
+        <img src=@("/Photo/NewCelebrity.png") style="width: 150px; margin:5px;" alt="New Celebrity" />
+    </a>
+    @foreach (var celebrity in Model)
+    {
+        <a href=@("/Celebrity/"+celebrity.Id)>
+            <img src=@("/Photo/"+celebrity.ReqPhotoPath) onerror="this.error=null; this.src='/Photo/Base.jpg'" style="width: 150px; margin:5px;" alt=@(celebrity.FullName) />
+        </a>
+    }
+</div>

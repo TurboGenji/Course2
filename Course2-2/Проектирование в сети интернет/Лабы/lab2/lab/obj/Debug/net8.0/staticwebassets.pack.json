@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\css\\index.css",
+      "PackagePath": "staticwebassets\\css\\index.css"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\jpg\\Berners-Lee.jpg",
+      "PackagePath": "staticwebassets\\jpg\\Berners-Lee.jpg"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\jpg\\Chomsky.jpg",
+      "PackagePath": "staticwebassets\\jpg\\Chomsky.jpg"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\jpg\\Codd.jpg",
+      "PackagePath": "staticwebassets\\jpg\\Codd.jpg"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\jpg\\Dijkstra.jpg",
+      "PackagePath": "staticwebassets\\jpg\\Dijkstra.jpg"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\jpg\\Knuth.jpg",
+      "PackagePath": "staticwebassets\\jpg\\Knuth.jpg"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\jpg\\Linus.jpg",
+      "PackagePath": "staticwebassets\\jpg\\Linus.jpg"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\jpg\\Neumann.jpg",
+      "PackagePath": "staticwebassets\\jpg\\Neumann.jpg"
+    },
+    {
+      "Id": "C:\\BELSTU\\Course2-2\\Проектирование в сети интернет\\lab2\\lab\\wwwroot\\js\\Calc.js",
+      "PackagePath": "staticwebassets\\js\\Calc.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.lab.props",
+      "PackagePath": "build\\lab.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.lab.props",
+      "PackagePath": "buildMultiTargeting\\lab.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.lab.props",
+      "PackagePath": "buildTransitive\\lab.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.lab.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

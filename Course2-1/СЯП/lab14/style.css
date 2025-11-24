@@ -1,0 +1,34 @@
+table {
+  border-collapse: collapse;
+  margin: 15px auto;
+  font-size: 25px;
+}
+table tr td {
+  border: 1px solid black;
+}
+table tr td input {
+  min-width: 10px;
+  max-width: 50px;
+  width: 5vw;
+  min-height: 10px;
+  max-height: 5vh;
+  height: 5vw;
+  text-align: center;
+  border: 0;
+  font-size: 18px;
+}
+table tr td input:focus {
+  outline: none;
+}
+table tr td:nth-child(3n):nth-child(-n+6) {
+  border-right-width: 3px;
+}
+table tr:nth-child(3n):nth-child(-n+6) td {
+  border-bottom-width: 3px;
+}
+
+button#generate, button#restart, button#check, button#newField {
+  padding: 10px 10px 10px 10px;
+  margin: auto;
+  font-size: 18px;
+}/*# sourceMappingURL=style.css.map */

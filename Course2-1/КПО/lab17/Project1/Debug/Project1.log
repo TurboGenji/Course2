@@ -1,0 +1,44 @@
+﻿Сборка начата 11.01.2025 13:23:01.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\lab17\Project1\Project1.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\Project1.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\Project1.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Debug\\" /Fd"Debug\vc143.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt Polska.cpp
+         Polska.cpp
+     1>C:\BELSTU\Course2-1\КПО\lab17\Project1\Polska.cpp(71,11): warning C4018: <: несоответствие типов со знаком и без знака
+     1>C:\BELSTU\Course2-1\КПО\lab17\Project1\Polska.cpp(71,28): warning C4018: <: несоответствие типов со знаком и без знака
+     1>C:\BELSTU\Course2-1\КПО\lab17\Project1\Polska.cpp(265): warning C4715: Polska::Sentence::start: значение возвращается не при всех путях выполнения
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\Project1.exe" /INCREMENTAL /ILK:"Debug\Project1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\Project1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\Project1.lib" /MACHINE:X86 Debug\ConsoleRead.obj
+         Debug\Error.obj
+         Debug\Execute.obj
+         Debug\Generate.obj
+         Debug\Graibach.obj
+         Debug\In.obj
+         Debug\Log.obj
+         Debug\LT.obj
+         Debug\Out.obj
+         Debug\Parm.obj
+         Debug\Polska.obj
+         Debug\TI.obj
+         Project1.vcxproj -> C:\BELSTU\Course2-1\КПО\lab17\Project1\Debug\Project1.exe
+       FinalizeBuildStatus:
+         Файл "Debug\Project1.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\Project1.tlog\Project1.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\lab17\Project1\Project1.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "C:\BELSTU\Course2-1\КПО\lab17\Project1\Project1.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         C:\BELSTU\Course2-1\КПО\lab17\Project1\Polska.cpp(71,11): warning C4018: <: несоответствие типов со знаком и без знака
+         C:\BELSTU\Course2-1\КПО\lab17\Project1\Polska.cpp(71,28): warning C4018: <: несоответствие типов со знаком и без знака
+         C:\BELSTU\Course2-1\КПО\lab17\Project1\Polska.cpp(265): warning C4715: Polska::Sentence::start: значение возвращается не при всех путях выполнения
+
+    Предупреждений: 3
+    Ошибок: 0
+
+Прошло времени 00:00:01.50

@@ -1,0 +1,22 @@
+﻿@model Celebrity
+@using DAL_Celebrity_MSSQL
+<head>
+    <link href="css/site.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div id="container">
+        <div id="buttons">
+            @using (Html.BeginForm())
+            {
+                <input type="hidden", value="@Model.Id", name="id"/>
+                <button name="action" value="delete">delete</button>
+                <button name="action" value="edit">edit</button>
+            }
+        </div>
+        <h1 id="Name">@Model.FullName</h1>
+        <img src=@("/Photo/"+Model.ReqPhotoPath) style="width: 300px; margin:5px;" alt=@(Model.FullName) />
+        @foreach (var item in ViewBag.wiki){
+            <a href="@item.Value" class="link">@item.Key</a>
+        }
+    </div>
+</body>

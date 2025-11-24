@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfWarman xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Warman>
+    <name>Name</name>
+    <age>20</age>
+  </Warman>
+  <Warman>
+    <name>Name</name>
+    <age>19</age>
+  </Warman>
+  <Warman>
+    <name>Name</name>
+    <age>20</age>
+  </Warman>
+</ArrayOfWarman>

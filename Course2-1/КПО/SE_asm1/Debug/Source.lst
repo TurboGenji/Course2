@@ -1,0 +1,78 @@
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/18/24 19:05:54
+Source.asm						     Page 1 - 1
+
+
+				.586P
+				.model flat, stdcall
+				includelib SE_asm1a.lib
+				.stack 4096
+				getmin PROTO : dword, : dword
+				ExitProcess PROTO: dword
+
+ 00000000			.data
+ 00000000 00000003		arr sdword 3,2,1,4,-5,6,7,8,9,10
+	   00000002
+	   00000001
+	   00000004
+	   FFFFFFFB
+	   00000006
+	   00000007
+	   00000008
+	   00000009
+	   0000000A
+ 00000028 00000000		res sdword 0
+ 00000000			.code
+
+
+ 00000000			main proc
+ 00000000  6A 0A		push 10
+ 00000002  68 00000000 R	push offset arr
+ 00000007  E8 00000000 E	call getmin
+ 0000000C  A3 00000028 R	mov res, eax
+ 00000011  6A FF		push -1
+ 00000013  E8 00000000 E	call ExitProcess
+ 00000018			main endp
+				end main
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/18/24 19:05:54
+Source.asm						     Symbols 2 - 1
+
+
+
+
+Segments and Groups:
+
+                N a m e                 Size     Length   Align   Combine Class
+
+FLAT . . . . . . . . . . . . . .	GROUP
+STACK  . . . . . . . . . . . . .	32 Bit	 00001000 Para	  Stack	  'STACK'	 
+_DATA  . . . . . . . . . . . . .	32 Bit	 0000002C Para	  Public  'DATA'	
+_TEXT  . . . . . . . . . . . . .	32 Bit	 00000018 Para	  Public  'CODE'	
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+ExitProcess  . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+getmin . . . . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+main . . . . . . . . . . . . . .	P Near	 00000000 _TEXT	Length= 00000018 Public STDCALL
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+@CodeSize  . . . . . . . . . . .	Number	 00000000h   
+@DataSize  . . . . . . . . . . .	Number	 00000000h   
+@Interface . . . . . . . . . . .	Number	 00000003h   
+@Model . . . . . . . . . . . . .	Number	 00000007h   
+@code  . . . . . . . . . . . . .	Text   	 _TEXT
+@data  . . . . . . . . . . . . .	Text   	 FLAT
+@fardata?  . . . . . . . . . . .	Text   	 FLAT
+@fardata . . . . . . . . . . . .	Text   	 FLAT
+@stack . . . . . . . . . . . . .	Text   	 FLAT
+arr  . . . . . . . . . . . . . .	DWord	 00000000 _DATA	
+res  . . . . . . . . . . . . . .	DWord	 00000028 _DATA	
+
+	   0 Warnings
+	   0 Errors

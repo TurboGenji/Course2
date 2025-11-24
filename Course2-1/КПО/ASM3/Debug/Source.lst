@@ -1,0 +1,111 @@
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/12/24 16:08:47
+Source.asm						     Page 1 - 1
+
+
+				.586P
+				.MODEL FLAT, stdcall
+				includelib kernel32.lib
+
+				ExitProcess PROTO: DWORD
+				.stack 4096
+
+ 00000000			.const
+
+ 00000000			.data
+ 00000000 10 20 30 40		myBytes byte 10h, 20h, 30h, 40h
+ 00000004 0008 003B 0044	myWords word 8h, 3Bh, 44h, 5Fh, 99h
+	   005F 0099
+ 0000000E 00000001		myDoubles dword 1, 2, 3, 4, 5, 6
+	   00000002
+	   00000003
+	   00000004
+	   00000005
+	   00000006
+ 00000026 0000000E R		myPointer dword myDoubles
+ 0000002A 00000001		arr dword 1,2,3,4,5,6,0
+	   00000002
+	   00000003
+	   00000004
+	   00000005
+	   00000006
+	   00000000
+
+ 00000000			.code
+
+ 00000000			check proc uses ebp
+ 00000001  BD 00000000		mov ebp, 0
+ 00000006  8B 4C 24 0C		mov ecx, [esp + 12]
+ 0000000A  BB 00000001		mov ebx, 1
+ 0000000F  8B 54 24 08		mov edx, [esp + 8]
+ 00000013			cycle:
+ 00000013  03 6C 8A FC		add ebp, [edx + ecx * type edx - type edx]
+ 00000017  8B 7C 8A FC		mov edi, [edx + ecx * type edx - type edx]
+ 0000001B  83 FF 00		cmp edi, 0
+ 0000001E  75 05		jne skip
+ 00000020  BB 00000000		mov ebx, 0
+ 00000025			skip:
+ 00000025  E2 EC		loop cycle
+ 00000027  8B C5		mov eax, ebp
+				ret
+ 0000002B			check endp
+
+ 0000002B			main proc
+ 0000002B  BE 00000004 R	mov esi, offset myWords
+ 00000030  66| 8B 46 04		mov ax, [esi + 4]
+ 00000034  66| 8B 5E 02		mov bx, [esi + 2]
+ 00000038  6A 07		push lengthof arr
+ 0000003A  68 0000002A R	push offset arr
+ 0000003F  E8 FFFFFFBC		call check
+ 00000044  6A FF		push -1
+ 00000046  E8 00000000 E	call ExitProcess
+ 0000004B			main endp
+				end main
+Microsoft (R) Macro Assembler Version 14.38.33135.0	    12/12/24 16:08:47
+Source.asm						     Symbols 2 - 1
+
+
+
+
+Segments and Groups:
+
+                N a m e                 Size     Length   Align   Combine Class
+
+CONST  . . . . . . . . . . . . .	32 Bit	 00000000 Para	  Public  'CONST'	 ReadOnly
+FLAT . . . . . . . . . . . . . .	GROUP
+STACK  . . . . . . . . . . . . .	32 Bit	 00001000 Para	  Stack	  'STACK'	 
+_DATA  . . . . . . . . . . . . .	32 Bit	 00000046 Para	  Public  'DATA'	
+_TEXT  . . . . . . . . . . . . .	32 Bit	 0000004B Para	  Public  'CODE'	
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+ExitProcess  . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+check  . . . . . . . . . . . . .	P Near	 00000000 _TEXT	Length= 0000002B Public STDCALL
+  cycle  . . . . . . . . . . . .	L Near	 00000013 _TEXT	
+  skip . . . . . . . . . . . . .	L Near	 00000025 _TEXT	
+main . . . . . . . . . . . . . .	P Near	 0000002B _TEXT	Length= 00000020 Public STDCALL
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+@CodeSize  . . . . . . . . . . .	Number	 00000000h   
+@DataSize  . . . . . . . . . . .	Number	 00000000h   
+@Interface . . . . . . . . . . .	Number	 00000003h   
+@Model . . . . . . . . . . . . .	Number	 00000007h   
+@code  . . . . . . . . . . . . .	Text   	 _TEXT
+@data  . . . . . . . . . . . . .	Text   	 FLAT
+@fardata?  . . . . . . . . . . .	Text   	 FLAT
+@fardata . . . . . . . . . . . .	Text   	 FLAT
+@stack . . . . . . . . . . . . .	Text   	 FLAT
+arr  . . . . . . . . . . . . . .	DWord	 0000002A _DATA	
+myBytes  . . . . . . . . . . . .	Byte	 00000000 _DATA	
+myDoubles  . . . . . . . . . . .	DWord	 0000000E _DATA	
+myPointer  . . . . . . . . . . .	DWord	 00000026 _DATA	
+myWords  . . . . . . . . . . . .	Word	 00000004 _DATA	
+
+	   0 Warnings
+	   0 Errors

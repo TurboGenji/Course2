@@ -1,0 +1,60 @@
+body{
+  justify-items: center;
+  height: 100vh;
+  background: #2A7B9B;
+  background: linear-gradient( rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 56%, rgba(237, 221, 83, 1) 100%);}
+#root{
+  justify-items: center;
+  justify-self: center;
+  width: 600px;
+  background-color: rgb(8, 0, 151);
+}
+#inp{
+  width: 600px;
+  display: flex;
+}
+#inp input{
+  height: 30px;
+  margin-left: 43px;
+}
+#todolist{
+  width: 600px;
+}
+.crossed{
+  text-decoration: line-through;
+  color: rgb(27, 56, 239);
+}
+input{
+  align-self: center;
+  margin: 0 10px;
+  border:2px solid rgb(145, 58, 136);
+  background-color: #d9ca473a;
+  color: rgb(216, 226, 33);
+  font-weight: 700;
+  font-size: 20pt;
+  border-radius: 5px;
+  height: 30px;
+}
+.task{
+  display: flex;
+  margin: 10px 0;
+  padding: 5px 0;
+  background-color: #2a7b9b84;
+  border-radius: 5px;
+}
+input::placeholder{
+  color: rgb(216, 226, 33);
+}
+button{
+  margin-left: 5px;
+  border:2px solid rgb(197, 138, 29);
+  background-color: #2A7B9B;
+  color: rgb(216, 226, 33);
+  font-weight: 700;
+  font-size: 16pt;
+}
+input:focus{
+  outline-width: 6px;
+  outline-color:darkblue;
+  outline-style: double;
+}

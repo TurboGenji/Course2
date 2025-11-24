@@ -1,0 +1,13 @@
+﻿@page
+@model lab7.indexModel
+<link rel="stylesheet" href="css/site.css"/>
+<h1>Celebrities Dictionary Internet Service</h1>
+<a href="/0">
+    <img src="/Photo/NewCelebrity.png" />
+</a>
+@foreach (var celebrity in Model.celebrities)
+{
+    <a href=@($"/Celebrity/{celebrity.Id}")>
+        <img alt="Not Found" onerror="this.onerror=null; this.src = '/Photo/Base.jpg';" src=@($"/Photo/{celebrity.ReqPhotoPath}") />
+    </a>
+}

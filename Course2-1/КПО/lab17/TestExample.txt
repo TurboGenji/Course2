@@ -1,0 +1,33 @@
+homebrew
+sidestory number func () {
+lets number i;
+i = 2;
+tell: "2";
+return i;
+};
+mainstory
+{
+lets string i ;
+lets boolean s;
+s = lexequal("Hi", "no") + 1;
+i = "Hi";
+tell: i;
+lets boolean c ;
+c= true;
+lets number k;
+repeat k < 3 {
+tell: "Удачи";
+k = k + 1;
+};
+lets number x ;
+x = 0b11010;
+lets number n;
+n = 0x1AB2;
+lets rune h;
+h = 'd';
+lets string f;
+f = "Key";
+x = (1 - n * x / 3)% 0;
+listen i;
+tell: i;
+}

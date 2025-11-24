@@ -1,0 +1,10 @@
+﻿@page
+@model lab7.Pages.CelebrityModel
+<h1>Celebrities Dictionary Internet Service</h1>
+<a href="/">Home</a> <a href="/" onclick="alert('Не добавлено');">Lifeevents</a>
+<hr />
+<div style="height:300px">
+    <h2>@Model.celebrity.FullName</h2>>
+    <img src="@($"/Photo/{Model.celebrity.ReqPhotoPath}")" onerror="this.onerror=null; this.src = '/Photo/Base.jpg';" style="height:200px" />
+</div>
+<hr/>

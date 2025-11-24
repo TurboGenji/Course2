@@ -1,0 +1,23 @@
+﻿Сборка начата 06.12.2024 17:33:38.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course2-1\КПО\SE_asm1a\SE_asm1a.vcxproj" в узле 3 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "Debug\SE_asm1a.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling Source.asm...
+         cmd.exe /C "C:\Users\comp\AppData\Local\Temp\tmpe438aeed7ecc4a1e97d35209ecfccb69.cmd"
+         ml.exe /c /nologo /Zi /Fo"Debug\Source.obj" /W3 /errorReport:prompt  /TaSource.asm
+       Lib:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX86\x86\Lib.exe /OUT:"C:\BELSTU\Course2-1\КПО\SE_asm1\Debug\SE_asm1a.lib" /NOLOGO /MACHINE:X86 Debug\Source.obj
+         SE_asm1a.vcxproj -> C:\BELSTU\Course2-1\КПО\SE_asm1\Debug\SE_asm1a.lib
+       FinalizeBuildStatus:
+         Файл "Debug\SE_asm1a.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\SE_asm1a.tlog\SE_asm1a.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course2-1\КПО\SE_asm1a\SE_asm1a.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.70

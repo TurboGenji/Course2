@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ASPA3.props" />
+</Project>
